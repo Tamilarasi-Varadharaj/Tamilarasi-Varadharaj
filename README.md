@@ -86,6 +86,8 @@ Some of my hands-on learning and project areas include:
 - ✈️ **TravelPlanner** – AI-powered travel planning application built using Python and Streamlit.
 - 🤖 **ProjectMind AI** – RAG-based document assistant for retrieving information from knowledge sources.
 - 🧠 **MCP Projects** – Exploring custom MCP servers and AI-tool integrations.
+- 🤓 **JARVIS** – A voice and gesture based assistant to help with client's working areas.
+- 🚗 **OnWheels** - A LLM based agent which will monitor quick commerce websites for rare and STH hotwheels and mattels and notify the user in whatsapp.
 
 More projects coming as I continue building and learning!
 
